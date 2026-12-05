@@ -1,0 +1,34 @@
+====================================================================
+MINI-COURIER PLANNER | DELIVERY PLAN
+====================================================================
+
+1. PARCEL PRIORITIZATION (priority descending, deadline ascending)
+  PKG105: priority=5, deadline=60 min, weight=2, value=45
+  PKG101: priority=5, deadline=90 min, weight=5, value=90
+  PKG103: priority=4, deadline=75 min, weight=6, value=110
+  PKG107: priority=4, deadline=150 min, weight=4, value=65
+  PKG102: priority=3, deadline=120 min, weight=4, value=70
+  PKG104: priority=2, deadline=180 min, weight=3, value=40
+  PKG106: priority=1, deadline=240 min, weight=7, value=80
+
+2. OPTIMAL BOX FILLING (0/1 Knapsack)
+  Capacity: 15 kg
+  Selected: PKG101, PKG103, PKG102
+  Total weight: 15 kg
+  Total value: 270
+
+3. DELIVERY TOUR (Nearest Neighbor over Dijkstra distances)
+  Route: DEPOT -> A -> B -> C -> DEPOT
+  Total road distance: 18.00 km
+  DEPOT -> A: 4.00 km (roads: DEPOT -> A)
+  A -> B: 2.00 km (roads: A -> B)
+  B -> C: 3.00 km (roads: B -> C)
+  C -> DEPOT: 9.00 km (roads: C -> DEPOT)
+
+4. ALGORITHM COMPLEXITIES
+  Merge Sort: O(n log n) time, O(n) auxiliary space
+  0/1 Knapsack: O(nW) time and O(nW) space
+  Dijkstra (heap): O((V+E) log V) per source
+  All-pairs via Dijkstra: O(V(V+E) log V)
+  Nearest Neighbor TSP: O(k^2) time, O(k) additional space
+====================================================================

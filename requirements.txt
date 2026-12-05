@@ -1,0 +1,2 @@
+# matplotlib is only required to generate runtime charts; core planner uses Python standard library.
+matplotlib>=3.7

@@ -1,0 +1,97 @@
+{
+  "project": "Mini-Courier Planner",
+  "depot": "DEPOT",
+  "capacity": 15,
+  "parcels": [
+    {
+      "id": "PKG101",
+      "destination": "A",
+      "priority": 5,
+      "deadline_minutes": 90,
+      "weight": 5,
+      "value": 90
+    },
+    {
+      "id": "PKG102",
+      "destination": "B",
+      "priority": 3,
+      "deadline_minutes": 120,
+      "weight": 4,
+      "value": 70
+    },
+    {
+      "id": "PKG103",
+      "destination": "C",
+      "priority": 4,
+      "deadline_minutes": 75,
+      "weight": 6,
+      "value": 110
+    },
+    {
+      "id": "PKG104",
+      "destination": "D",
+      "priority": 2,
+      "deadline_minutes": 180,
+      "weight": 3,
+      "value": 40
+    },
+    {
+      "id": "PKG105",
+      "destination": "A",
+      "priority": 5,
+      "deadline_minutes": 60,
+      "weight": 2,
+      "value": 45
+    },
+    {
+      "id": "PKG106",
+      "destination": "E",
+      "priority": 1,
+      "deadline_minutes": 240,
+      "weight": 7,
+      "value": 80
+    },
+    {
+      "id": "PKG107",
+      "destination": "C",
+      "priority": 4,
+      "deadline_minutes": 150,
+      "weight": 4,
+      "value": 65
+    }
+  ],
+  "graph": {
+    "DEPOT": {
+      "A": 4,
+      "B": 7,
+      "C": 9
+    },
+    "A": {
+      "DEPOT": 4,
+      "B": 2,
+      "D": 5
+    },
+    "B": {
+      "DEPOT": 7,
+      "A": 2,
+      "C": 3,
+      "E": 8
+    },
+    "C": {
+      "DEPOT": 9,
+      "B": 3,
+      "D": 2,
+      "E": 4
+    },
+    "D": {
+      "A": 5,
+      "C": 2,
+      "E": 3
+    },
+    "E": {
+      "B": 8,
+      "C": 4,
+      "D": 3
+    }
+  }
+}
